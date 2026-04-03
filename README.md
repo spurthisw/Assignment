@@ -62,20 +62,20 @@ Open the local Vite URL printed in the terminal.
 
 The repository already contains three screenshots in `src/screenshots/`:
 
-- `src/screenshots/OutputForCustomer_1.png`
-- `src/screenshots/OutputForCustomer_2.png`
-- `src/screenshots/OutputForCustomer_3.png`
+- `src/OutputForCustomer_1.png`
+- `src/OutputForCustomer_2.png`
+- `src/OutputForCustomer_3.png`
 
 ## Screenshots
 
 ### Customer 1
-![Output for Customer 1](public/screenshots/OutputForCustomer_1.png)
+![Output for Customer 1](src/OutputForCustomer_1.png) 
 
 ### Customer 2
-![Output for Customer 2](public/screenshots/OutputForCustomer_2.png)
+![Output for Customer 2](src/OutputForCustomer_2.png)
 
 ### Customer 3
-![Output for Customer 3](public/screenshots/OutputForCustomer_3.png)
+![Output for Customer 3](src/OutputForCustomer_3.png)
 ```
 
 
