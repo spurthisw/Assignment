@@ -1,0 +1,21 @@
+[
+  { "customerId": 1, "transactionId": "T001", "amount": 120.5, "date": "2025-01-12" },
+  { "customerId": 1, "transactionId": "T002", "amount": 75.0, "date": "2024-11-05" },
+  { "customerId": 1, "transactionId": "T003", "amount": 45.0, "date": "2023-03-22" },
+  { "customerId": 1, "transactionId": "T008", "amount": 100.0, "date": "2022-12-01" },
+  { "customerId": 1, "transactionId": "T009", "amount": 200.0, "date": "2021-06-15" },
+  { "customerId": 1, "transactionId": "T010", "amount": 50.0, "date": "2024-01-10" },
+  { "customerId": 1, "transactionId": "T011", "amount": 150.75, "date": "2023-11-11" },
+
+  { "customerId": 2, "transactionId": "T004", "amount": 54.0, "date": "2025-01-10" },
+  { "customerId": 2, "transactionId": "T005", "amount": 180.0, "date": "2022-02-28" },
+  { "customerId": 2, "transactionId": "T012", "amount": 49.5, "date": "2021-05-05" },
+  { "customerId": 2, "transactionId": "T013", "amount": 101.0, "date": "2023-07-07" },
+  { "customerId": 2, "transactionId": "T014", "amount": 500.0, "date": "2024-08-08" },
+
+  { "customerId": 3, "transactionId": "T006", "amount": 99.99, "date": "2025-03-11" },
+  { "customerId": 3, "transactionId": "T007", "amount": 150.75, "date": "2021-10-10" },
+  { "customerId": 3, "transactionId": "T015", "amount": 100.0, "date": "2022-09-09" },
+  { "customerId": 3, "transactionId": "T016", "amount": 30.0, "date": "2023-02-02" },
+  { "customerId": 3, "transactionId": "T017", "amount": 275.5, "date": "2024-06-06" }
+]
